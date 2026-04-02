@@ -1,0 +1,9 @@
+services:
+  irc:
+    build: .
+    ports:
+      - "6667:6667"
+    volumes:
+      - ./config.ini:/app/config.ini
+      - ./motd.txt:/app/motd.txt
+    restart: unless-stopped

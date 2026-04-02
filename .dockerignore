@@ -1,0 +1,14 @@
+irc_venv/
+__pycache__/
+irc_commands/__pycache__/
+*.pyc
+.git/
+demo*.py
+test_*.py
+notes.txt
+requirements.txt
+FUNCTIONALITY.md
+README.md
+rfc1459.txt
+config.ini
+motd.txt

@@ -1,0 +1,3 @@
+Welcome to this IRC server!
+This server is running an RFC 1459 compliant implementation.
+Please behave and enjoy your stay.
